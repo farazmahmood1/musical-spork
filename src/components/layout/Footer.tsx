@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react"
 import { BRAND, NAV_LINKS, SOCIAL_LINKS } from "@/lib/constants"
-import { Lightning, Whatsapp } from "@/components/icons/brand"
+import { Whatsapp } from "@/components/icons/brand"
 
 export function Footer() {
   return (
@@ -29,9 +29,11 @@ export function Footer() {
             className="inline-flex items-center gap-3 group mb-5"
             aria-label={BRAND.name}
           >
-            <span className="inline-flex items-center justify-center size-10 rounded-full electric-grad glow-soft text-bg">
-              <Lightning className="size-4" />
-            </span>
+            <img
+              src="/storm-logo.png"
+              alt=""
+              className="size-7 object-contain"
+            />
             <span
               className="font-serif text-xl md:text-2xl uppercase text-text"
               style={{ letterSpacing: "0.28em" }}

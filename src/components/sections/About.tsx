@@ -3,9 +3,9 @@ import { ArrowRight } from "lucide-react"
 import { fadeUp, stagger, viewportOnce } from "@/lib/motion"
 
 const IMG_TOP =
-  "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80"
+  "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=80"
 const IMG_BOTTOM =
-  "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=900&q=80"
+  "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
 
 export function About() {
   return (

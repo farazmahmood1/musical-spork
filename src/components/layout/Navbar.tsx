@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import { Menu } from "lucide-react"
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet"
 import { Button } from "@/components/ui/button"
-import { Lightning, Whatsapp } from "@/components/icons/brand"
+import { Whatsapp } from "@/components/icons/brand"
 import { BRAND, NAV_LINKS } from "@/lib/constants"
 import { cn } from "@/lib/utils"
 
@@ -33,9 +33,11 @@ export function Navbar() {
           className="flex items-center gap-2 group"
           aria-label={BRAND.name}
         >
-          <span className="inline-flex items-center justify-center size-9 rounded-full electric-grad glow-soft text-bg transition-transform group-hover:scale-110">
-            <Lightning className="size-4" />
-          </span>
+          <img
+            src="/storm-logo.png"
+            alt=""
+            className="size-7 object-contain transition-transform group-hover:scale-110"
+          />
           <span
             className="font-serif text-base md:text-lg uppercase text-text"
             style={{ letterSpacing: "0.28em" }}

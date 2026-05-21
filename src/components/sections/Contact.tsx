@@ -3,7 +3,7 @@ import { useForm } from "react-hook-form"
 import { zodResolver } from "@hookform/resolvers/zod"
 import { z } from "zod"
 import { toast } from "sonner"
-import { Mail, Send, MessageCircle, ArrowUpRight } from "lucide-react"
+import { Send, ArrowUpRight } from "lucide-react"
 
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -129,31 +129,6 @@ export function Contact() {
             </a>
 
             <div className="space-y-6 text-sm">
-              <div className="flex items-start gap-4">
-                <span className="inline-flex items-center justify-center size-9 rounded-full border border-line text-electric shrink-0 mt-0.5">
-                  <Mail className="size-4" />
-                </span>
-                <div>
-                  <p className="eyebrow mb-1.5">Email</p>
-                  <a
-                    href={`mailto:${BRAND.email}`}
-                    className="font-serif text-xl text-text hover:text-electric transition-colors"
-                  >
-                    {BRAND.email}
-                  </a>
-                </div>
-              </div>
-              <div className="flex items-start gap-4">
-                <span className="inline-flex items-center justify-center size-9 rounded-full border border-line text-electric shrink-0 mt-0.5">
-                  <MessageCircle className="size-4" />
-                </span>
-                <div>
-                  <p className="eyebrow mb-1.5">Response time</p>
-                  <p className="font-serif text-xl text-text">
-                    We reply {BRAND.responseTime}
-                  </p>
-                </div>
-              </div>
               <div>
                 <p className="eyebrow mb-3">Find us</p>
                 <ul className="flex gap-3">
@@ -176,7 +151,7 @@ export function Contact() {
           </motion.div>
 
           {/* Right column — form */}
-          <motion.form
+          {/* <motion.form
             variants={fadeUp}
             onSubmit={handleSubmit(onSubmit)}
             noValidate
@@ -301,7 +276,7 @@ export function Contact() {
                 </>
               )}
             </Button>
-          </motion.form>
+          </motion.form> */}
         </div>
       </div>
     </motion.section>

@@ -2,12 +2,7 @@
 // Edit names, prices, and links without touching components.
 
 import type { ComponentType, SVGProps } from "react"
-import {
-  Instagram,
-  Youtube,
-  Vimeo,
-  Whatsapp,
-} from "@/components/icons/brand"
+import { Instagram, Whatsapp } from "@/components/icons/brand"
 
 type IconComponent = ComponentType<SVGProps<SVGSVGElement>>
 
@@ -270,8 +265,6 @@ export const SOCIAL_LINKS: SocialLink[] = [
     icon: Instagram,
   },
   { label: "WhatsApp", href: BRAND.whatsappLink, icon: Whatsapp },
-  { label: "Vimeo", href: "https://vimeo.com", icon: Vimeo },
-  { label: "YouTube", href: "https://youtube.com", icon: Youtube },
 ]
 
 // ─────────────────────────────────────────────────────────────────────
